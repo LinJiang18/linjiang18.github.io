@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our first-author paper [**E4GEN**](/publications/#jiang2026e4gen) about **Extreme-aware Time-series Generation** is accepted by **NeurIPS 2026**. A good milestone during my PhD journey!
+My first-author paper [**E4GEN**](/publications/#jiang2026e4gen) on **Extreme-aware Time-series Generation** has been accepted to **NeurIPS 2026**. A good milestone during my PhD journey!
