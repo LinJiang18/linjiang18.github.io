@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper [**UQGNN**](/publications/#yu2025uqgnn) about **Uncertainty Quantification of GNNs** is accepted by **ACM SIGSPATIAL 2025** (full research paper track).
+Our paper [**UQGNN**](/publications/#yu2025uqgnn) on **Uncertainty Quantification of GNNs** has been accepted to **ACM SIGSPATIAL 2025** (full research paper track).

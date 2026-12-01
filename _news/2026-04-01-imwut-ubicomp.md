@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Our paper [**SynHAT**](/publications/#jiang2026synhat) about **Human Activity Trace Generation** is accepted by **ACM IMWUT/UbiComp 2026**.
+Our paper [**SynHAT**](/publications/#jiang2026synhat) on **Human Activity Trace Generation** has been accepted to **ACM IMWUT/UbiComp 2026**.
