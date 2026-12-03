@@ -85,7 +85,7 @@ Measure whether text fits on one line: fetch Roboto 300's TTF from `https://font
 
 Entries shared with Dahai Yu's site were taken from it (verified there against Crossref, DBLP and the arXiv API; abstracts are the authors' own). The rest come from the v0 site.
 
-- Published paper: `doi` (the DOI button already reaches the publisher page), preprint kept only as `arxiv`. No `html` field on any entry: it duplicated the DOI or arXiv button. **Never add a second entry for the preprint.**
+- Published paper: `doi` (the DOI button already reaches the publisher page), preprint kept only as `arxiv`. `html` only where a published paper has no DOI (NeurIPS: E4GEN's official page is its neurips.cc virtual poster page); never an `html` that repeats the DOI or arXiv button. **Never add a second entry for the preprint.**
 - `note` = status line only ("Under submission." — never name the venue a paper is submitted to; co-first authors); no track names, and no "To appear." on accepted papers — the venue badge already says where it appears.
 - Only claim pages, volumes and author lists you can source. GeoGen (`10.1609/aaai.v40i2.37111`): the published author list has no Dahai Yu, even though DBLP and Scholar list him — go by the publisher.
 - Co-first authors: `*` after the last name (`Jiang*, Lin`) — the gem superscripts `*∗†‡§¶‖&^`, not `+`.

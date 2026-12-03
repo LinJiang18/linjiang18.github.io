@@ -18,7 +18,8 @@
 %   home page papers    -> chosen and ordered in _includes/selected_papers.liquid (no `selected` field)
 %   abbr                -> venue badge; the colour comes from _data/venues.yml
 %   preview             -> thumbnail in assets/img/publication_preview/
-%   doi / arxiv         -> link buttons; no `html` field, it just repeated one of them
+%   doi / arxiv         -> link buttons
+%   html                -> "HTML" button; only for the official page of a published paper with no DOI (NeurIPS), never a copy of the DOI or arXiv link
 %   code                -> "Code" button; only on papers chosen to show one (not every paper with public code)
 %   arxiv               -> preprint of a published paper; do NOT add a second entry for the preprint, it would duplicate the paper
 %   note                -> rendered as a second line under the venue
@@ -78,6 +79,7 @@
   author      = {Jiang, Lin and Yu, Dahai and Li, Ximiao and Wang, Guang},
   booktitle   = neurips,
   year        = {2026},
+  html        = {https://neurips.cc/virtual/2026/loc/atlanta/poster/153750},
   arxiv       = {2606.01634},
   code        = {https://github.com/LinJiang18/E4GEN},
   abstract    = {Generating realistic time series is essential for scientific research and real-world applications. However, existing methods often emphasize overall distributional fidelity while failing to faithfully capture extreme events. To advance existing research, we propose E4GEN, an explainable diffusion framework for extreme event-aware time-series generation. E4GEN provides systematic insights into when, what, and how to control extreme-event generation through three key components. First, E-Activator learns the dataset-adaptive extreme-control signal activation step during the denoising process without interfering with regular temporal components, including trend and seasonality. Second, E-Predictor determines what control signal to enforce through Self-Driven Semantic Prediction, where each sample derives its own control signal by inferring latent extreme-event information during generation. It also includes a novel Data-Conditioned Training, Noise-Initiated Sampling mechanism to address the issue of unavailable training labels. Third, E-Control specifies how to control extreme-event generation through a trainable Extreme Control Network, which transforms the semantic control signal into layer-wise signals and injects it into the denoising process. We evaluate E4GEN on six datasets with 17 metrics, and extensive experiments show that E4GEN outperforms state-of-the-art models across multiple dimensions, including overall fidelity, extreme-event fidelity, and downstream utility.}
