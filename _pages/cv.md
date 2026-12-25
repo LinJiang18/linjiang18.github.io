@@ -56,6 +56,10 @@ description: Awards, work, and education.
   }
 </style>
 
+<p>
+  <a href="{{ site.data.socials.cv_pdf | relative_url }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener">Full CV (PDF)</a>
+</p>
+
 {% for section in site.data.cv.cv.sections %}
 <section class="xp-card" id="{{ section[0] | slugify }}">
   <h2>{{ section[0] }}</h2>

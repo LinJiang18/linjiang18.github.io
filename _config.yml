@@ -121,6 +121,7 @@ exclude:
   - README.md
   - tools # tools/check.py is a dev script; without this it is published at /tools/
   - paper # local PDFs used to crop publication thumbnails; some are paywalled, never publish them
+  - cv-source # untracked LaTeX source of the CV; only assets/pdf/Lin_Jiang_CV.pdf is published
   - UFOdestiny.github.io # untracked local copy of the site this layout came from; a local build would otherwise build its pages too
 
 # Theme assets no page can request are pruned in _plugins/prune_theme_assets.rb, not here: `exclude` never sees them, because Jekyll's theme-assets reader walks the gem's assets/ directory without consulting it.

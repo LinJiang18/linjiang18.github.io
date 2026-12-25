@@ -100,7 +100,7 @@ Entries shared with Dahai Yu's site were taken from it (verified there against C
 
 ### CV PDF
 
-There is none yet. To add one, put it in `assets/pdf/` and set `cv_pdf:` in `_data/socials.yml` (a navbar icon; `check.py` checks the file exists). `_pages/cv.md` does not read `cv_pdf` — that was the removed plugin's layout; link the PDF from the page body if wanted there too.
+`assets/pdf/Lin_Jiang_CV.pdf`, linked from the navbar icon (`cv_pdf:` in `_data/socials.yml`; `check.py` checks the file exists) and the button at the top of `_pages/cv.md`, which reads the same key. To update: edit `cv-source/main.tex` (local only, git-ignored, excluded from the build), compile twice with XeLaTeX inside `cv-source/`, and overwrite the PDF **under the same name** so shared links stay valid. Never name the venue of a paper under submission in it.
 
 ## Findability
 

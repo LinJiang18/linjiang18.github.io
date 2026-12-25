@@ -6,6 +6,6 @@ research_gate_profile: Lin-Jiang-91 # the part after /profile/ -> https://www.re
 orcid_id: 0009-0003-5770-3161 # your ORCID iD
 github_username: LinJiang18 # your GitHub username
 linkedin_username: lin-jiang-42769a23b # your LinkedIn handle
-# cv_pdf: /assets/pdf/<file>.pdf -- add once there is a CV PDF in assets/pdf/ (also set `cv_pdf` in _pages/cv.md)
+cv_pdf: /assets/pdf/Lin_Jiang_CV.pdf # keep this file name when updating the CV, so shared links stay valid
 # semanticscholar_id: # Semantic Scholar author ID
 # rss_icon: -- keep this commented out, not `false`: jekyll-socials renders every key that is present, whatever its value.

@@ -12,3 +12,5 @@ _site/
 UFOdestiny.github.io/
 # Paper PDFs used only to crop thumbnails; some are paywalled.
 paper/
+# LaTeX source of the CV; only the compiled PDF in assets/pdf/ is published.
+cv-source/
